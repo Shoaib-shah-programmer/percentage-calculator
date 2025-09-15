@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#main{
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    padding-top: 80px;
+
+}
+
+label{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+}
+
+#button{
+    font-family: 'Courier New', Courier, monospace;
+
+    
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 70px;
+}
+
+.heading{
+    text-transform: uppercase;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding-top: 65px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+
+}
